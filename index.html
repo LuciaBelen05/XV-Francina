@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07152c">
+<meta name="robots" content="noindex,nofollow">
+<title>Fran | Mis XV</title>
+<link rel="stylesheet" href="styles.css">
+<script src="config.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="night" aria-hidden="true" id="stars"></div>
+<main>
+<section class="cover" id="cover">
+  <div class="orbit" aria-hidden="true"></div>
+  <p class="eyebrow">Mis XV</p>
+  <h1>Francina</h1>
+  <p class="date">Algo esta por suceder...</p>
+  <button class="envelope" id="open-card" aria-label="Abrir invitación">
+    <span class="letter">Mis XV<br><em>Francina</em></span>
+    <span class="pocket"></span><span class="flap"></span><span class="seal">F</span>
+  </button>
+  <button class="button" id="open-label">Abrir invitación</button>
+</section>
+<article id="invitation" hidden>
+<header class="hero animated-hero">
+    <div class="hero-copy" id="hero-copy">
+        <h1 class="animated-name">Fran</h1>
+        <p class="date animated-date">
+            27 · 02 · 2027
+        </p>
+        <p class="intro animated-phrase">
+            Una noche, mil recuerdos.<br>
+            Y las personas que quiero a mi lado.
+        </p>
+        <a class="scroll-link animated-scroll"
+           href="#recuerdos">
+            Descubrí la invitación ↓
+        </a>
+    </div>
+</header>
+<section class="memories" id="recuerdos">
+  <p class="eyebrow">Un poquito de mi historia</p>
+  <h2>De sueños a recuerdos</h2>
+  <figure class="photo-frame">
+    <img src="assets/mini_fran.webp.jpg"alt="Fran de pequeña, sonriente" loading="lazy">
+    <figcaption>Los pequeños momentos que me trajeron hasta acá.</figcaption>
+  </figure>
+  <p class="quote">Y ahora empieza un nuevo capítulo...</p>
+</section>
+<section class="panel" id="fecha">
+  <p class="eyebrow">Reservá la fecha</p>
+  <div class="calendar"><span>SÁBADO</span><strong>27</strong><span>FEBRERO · 2027</span></div>
+  <p id="event-time">Horario a confirmar</p>
+  <h2>Falta cada vez menos</h2>
+  <div class="countdown" aria-label="Cuenta regresiva">
+    <div><span id="days">00</span><small>DÍAS</small></div>
+    <div><span id="hours">00</span><small>HORAS</small></div>
+    <div><span id="minutes">00</span><small>MIN</small></div>
+    <div><span id="seconds">00</span><small>SEG</small></div>
+  </div>
+  <a class="button" id="calendar-link" target="_blank" rel="noopener noreferrer">Agendar fecha</a>
+</section>
+<section class="location">
+  <span class="star-mark" aria-hidden="true">✧</span>
+  <p class="eyebrow">Dónde festejamos</p>
+  <h2>Rancho Aparte</h2>
+  <p id="address">Dirección a confirmar</p>
+  <a class="button" id="map-link" target="_blank" rel="noopener noreferrer" hidden>Cómo llegar</a>
+  <div class="dress-code">
+    <div class="dress-divider"></div>
+    <p class="eyebrow">Dress code</p>
+    <h2>Tonos pastel</h2>
+    <div class="color-palette">
+        <span style="background: #F8DCE5"></span>
+        <span style="background: #EDB8CB"></span>
+        <span style="background: #F2C9D9"></span>
+        <span style="background: #DAEBFA"></span>
+        <span style="background: #BBD9F0"></span>
+        <span style="background: #A6C9E7"></span>
+    </div>
+    <p>Colores claros.</p>
+</div>
+</section>
+<section class="panel" id="rsvp">
+  <p class="eyebrow">Confirmación de asistencia</p>
+  <h2>¿Me acompañás?</h2>
+  <p>Me encantaría compartir esta noche con vos.</p>
+<form id="rsvp-form">
+    <label for="guest">Nombre y apellido </label>
+    <input id="guest"
+           name="guest"
+           required
+           maxlength="100"
+           placeholder="Ej. Mirtha Legrand">
+    <fieldset>
+        <legend>¿Vas a venir?</legend>
+        <label class="choice">
+            <input type="radio"
+                   name="attendance"
+                   value="Sí"
+                   required>
+            ¡Sí, vamos!
+        </label>
+        <label class="choice">
+            <input type="radio"
+                   name="attendance"
+                   value="No"
+                   required>
+            No podremos asistir
+        </label>
+    </fieldset>
+    <div id="attendance-details" hidden>
+        <label for="menu">¿Requieren menú especial?</label>
+        <input type="text"
+               id="menu"
+               name="menu"
+               placeholder="Ej. 1 vegetariano, 1 sin TACC"
+               maxlength="200"
+               disabled>
+    </div>
+    <label for="observations">Observaciones (opcional)</label>
+    <textarea id="observations"
+              name="observations"
+              maxlength="300"
+              placeholder="Dejanos un comentario..."
+              rows="3"></textarea>
+    <button class="button" type="submit">
+        Enviar confirmación
+    </button>
+    <p role="status" id="response"></p>
+</form>
+</section>
+<footer><p class="eyebrow">Gracias por ser parte</p><h2 class="farewell">¡Te espero!</h2><p>Fran · Mis XV</p><p class="date">27 · 02 · 2027</p></footer>
+<button class="music" id="music-button" type="button" hidden aria-label="Reproducir música" aria-pressed="false">♫</button>
+<audio id="music" loop preload="none"></audio>
+</article>
+</main>
+</body>
+</html>

@@ -295,3 +295,21 @@ attendanceOptions.forEach(option => {
         $("menu").disabled = !attends;
     });
 });
+$("copy-alias").addEventListener("click", async () => {
+
+    const alias = $("gift-alias").textContent.trim();
+
+    try {
+        await navigator.clipboard.writeText(alias);
+
+        $("copy-alias").textContent = "✓ Alias copiado";
+
+        setTimeout(() => {
+            $("copy-alias").textContent = "Copiar alias";
+        }, 2500);
+
+    } catch (error) {
+        $("copy-alias").textContent = "Copiá el alias manualmente";
+    }
+
+});

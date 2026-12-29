@@ -205,3 +205,47 @@ h1 {
     font-size: 13px;
     color: #E5D6B6;
 }
+.gift-section {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.gift-icon {
+    font-size: 40px;
+    color: #E5C484;
+    margin-bottom: 15px;
+}
+
+.gift-section h2 {
+    font-size: 28px;
+}
+
+.gift-phrase {
+    font-style: italic;
+    color: #D2D8E4;
+    font-size: 16px;
+}
+
+.alias-box {
+    max-width: 300px;
+    margin: 25px auto;
+    padding: 18px;
+    border: 1px solid #d7b16b50;
+    border-radius: 8px;
+    background: #ffffff08;
+}
+
+.alias-box span {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 8px;
+    color: #D2D8E4;
+}
+
+.alias-box strong {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: #E5C484;
+    overflow-wrap: anywhere;
+}
